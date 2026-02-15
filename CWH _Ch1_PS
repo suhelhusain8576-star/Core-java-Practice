@@ -1,0 +1,12 @@
+
+public class CWH _Ch1_PS {
+    public static void main(String[] args){
+        int a = 22;
+        int b = 22;
+        int c = 33;
+        int sum = a+b+c;
+        System.out.println(sum);
+    }
+
+    
+}
